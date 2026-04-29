@@ -1,0 +1,5 @@
+{
+  "api_url": "https://example-api.com",
+  "retry_count": 3,
+  "timeout": 60
+}
